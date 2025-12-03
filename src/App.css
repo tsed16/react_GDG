@@ -1,38 +1,30 @@
-/* Container styling */
-.container {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  text-align: center;
-  padding: 50px;
-  background-color: #f0f4f8;
-  color: #333;
+/* Basic styles for Flavor Haven landing page */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff7ec;
+  margin: 0;
+  padding: 0;
 }
 
-/* Header styling */
-.header {
-  color: #007acc;
-  margin-bottom: 10px;
+h1 {
+  color: #d35400;
 }
 
-.subHeader {
-  color: #005f99;
-  margin-bottom: 20px;
+h2 {
+  color: #e67e22;
 }
 
-/* Paragraph styling */
-.paragraph {
-  font-size: 18px;
+p {
+  color: #444;
   line-height: 1.6;
-  margin-bottom: 20px;
 }
 
-/* Feature list styling */
-.featureList {
-  text-align: left;
-  display: inline-block;
-  margin-bottom: 20px;
-  padding-left: 20px;
+ul {
+  color: #555;
 }
 
-.featureList li {
-  margin-bottom: 10px;
+div {
+  max-width: 800px;
+  margin: auto;
 }

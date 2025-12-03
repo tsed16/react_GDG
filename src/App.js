@@ -1,28 +1,25 @@
 import React from "react";
 import "./App.css";
-
-function App() {
+export default function App() {
   return (
-    <div className="container">
-      <h1 className="header">Welcome to My Dream Project</h1>
-      <h2 className="subHeader">Your Personal Productivity Companion</h2>
-
-      <p className="paragraph">
-        This is the landing page for my new project — a tool designed to help
-        users stay organized, motivated, and focused every day.
+    <div className="p-8">
+      <h1 className="text-4xl font-bold mb-4">Welcome to Flavor Haven</h1>
+      <h2 className="text-2xl font-semibold mb-2">Your Favorite Food, Fresh & Fast</h2>
+      <p className="mb-4 max-w-xl">
+        At Flavor Haven, we bring you delicious meals made with love. Explore our menu, order your favorites, and enjoy a delightful dining experience.
       </p>
 
-      <h3>Features (Coming Soon!)</h3>
-      <ul className="featureList">
-        <li>Daily task planning</li>
-        <li>Goal tracking</li>
-        <li>Progress insights</li>
-        <li>Simple and clean user interface</li>
+      <h2 className="text-xl font-semibold mb-2">Why Choose Us?</h2>
+      <ul className="list-disc pl-6 space-y-1">
+        <li>Fresh ingredients sourced daily</li>
+        <li>Fast delivery right to your door</li>
+        <li>Wide variety of meals & desserts</li>
+        <li>Friendly customer service</li>
       </ul>
 
-      <p className="paragraph">Stay tuned! More features will be added as the project grows.</p>
+      <p className="mt-6 max-w-xl">
+        Stay tuned! This is just the beginning of your dream restaurant project.
+      </p>
     </div>
   );
 }
-
-export default App;
